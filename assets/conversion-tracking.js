@@ -101,7 +101,7 @@
       return;
     }
 
-    if (/(wa\\.me|api\\.whatsapp|whatsapp\\.com)/i.test(href)) {
+    if (/(wa\.me|api\.whatsapp|whatsapp\.com)/i.test(href)) {
       var label = (link.innerText || link.textContent || "").trim().slice(0, 100);
       sendLeadEvent("whatsapp_click", {
         method: "whatsapp",
